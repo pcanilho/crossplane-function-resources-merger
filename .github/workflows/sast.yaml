@@ -24,6 +24,6 @@ jobs:
       #
       # Was @master, a mutable ref executing with this workflow's token.
       - name: Run Gosec Security Scanner
-        uses: securego/gosec@c990c86ca717f1b9dde652d26f8e795a16725fdb # post-v2.29.0
+        uses: securego/gosec@e7685000124dacf6157870177d17bae6b10e4359 # post-v2.29.0
         with:
           args: ./...
